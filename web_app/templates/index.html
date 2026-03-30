@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamster Emotion Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Hamster Emotion Detector</h1>
+        
+        <div class="content">
+            <div class="webcam-section">
+                <h2>Your Face</h2>
+                <video id="webcam" autoplay playsinline></video>
+                <canvas id="canvas" style="display:none;"></canvas>
+                <p id="emotion-label">Detecting...</p>
+            </div>
+            
+            <div class="hamster-section">
+                <h2>Hamster Match</h2>
+                <img id="hamster-image" src="" alt="Hamster" />
+                <p id="emotion-name">---</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
